@@ -1,0 +1,1 @@
+# decoratorPatternLA7
