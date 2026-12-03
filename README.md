@@ -14,6 +14,7 @@ Benefits include the "Standard Savings Account" plus "with Insurance".
 ## Objective
 Develop a decorator pattern approach that will implement the given UML diagram.
 <img width="781" height="507" alt="image" src="https://github.com/user-attachments/assets/6249c0f4-738f-4bde-b700-f5567320cb6d" />
+
 The `BankAccountDecorator` must be an interface.
 
 ## Expected Output
